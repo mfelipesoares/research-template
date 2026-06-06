@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lorem Ipsum Article - by Felipe Soares">
+
+    <script src="./libs/marked.min.js"></script>
+    <script src="./libs/purify.min.js"></script>
+    <link href="./libs/roboto.css" rel="stylesheet">
+    <script src="./libs/katex.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <link rel="shortcut icon" href="./data/images/favicon.svg" type="image/x-icon">
+
+    <title>My article</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Roboto', sans-serif; background: #ffffff; color: #212121; }
+    </style>
+</head>
+<body>
+    <header-article badges="./data/markdown/badges.md">
+
+        <title-article>Lorem ipsum: a template for articles</title-article>
+
+        <authors-grid>
+            <author-article orcid="https://orcid.org/0009-0005-3413-2524" photo="./data/images/felipe.jpeg" affiliations="1" >Felipe Soares</author-article>
+            <author-article orcid="https://orcid.org/" photo="./data/images/sheldon.jpg" affiliations="2">Sheldon Lee Cooper</author-article>
+            <author-article orcid="https://orcid.org/" photo="./data/images/leonard.jpg" affiliations="2" >Leonard Leakey Hofstadter</author-article>
+            <author-article orcid="https://orcid.org/" photo="./data/images/howard.jpeg" affiliations="2">Howard Joel Wolowitz</author-article>
+            <author-article orcid="https://orcid.org/" photo="./data/images/raj.jpg" affiliations="2">Rajesh Ramayan Koothrappali</author-article>
+            <author-article orcid="https://orcid.org/" photo="./data/images/amy.jpg" affiliations="2">Amy Farrah Fowler</author-article>
+        </authors-grid>
+
+        <affiliations-article>
+            <affiliation-item id="1">
+                Federal University of Goiás
+            </affiliation-item>
+            <affiliation-item id="2">
+                California Institute of Technology
+            </affiliation-item>
+        </affiliations-article>
+    </header-article>
+
+    <main-article>
+        <markdown-content src="./data/markdown/main.md"></markdown-content>
+    </main-article>
+
+    <footer-article>
+        <bibtex-article src="./data/bibtex/example.bib"></bibtex-article>
+    </footer-article>
+
+    <script src="./researchTemplate.min.js"></script>
+</body>
+</html>
