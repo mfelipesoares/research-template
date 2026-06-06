@@ -1,0 +1,3 @@
+- Badge in blue [blue]
+- Badge in green [green]
+- Badge in red  [red]
